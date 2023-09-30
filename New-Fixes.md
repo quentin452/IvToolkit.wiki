@@ -1,3 +1,3 @@
 // Fixes
 
-Fix crash when exporting large structures due to buffer overflow from recurrent complex
+Fix errors/cannot export large structures due to buffer overflow from recurrent complex
