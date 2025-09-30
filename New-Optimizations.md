@@ -9,3 +9,4 @@
     This resolves the ArrayIndexOutOfBounds exceptions occurring for very large block collections and improves the robustness and efficiency of the packing.
 
 
+    Significantly improved Maze generation speed
